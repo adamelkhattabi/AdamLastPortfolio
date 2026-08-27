@@ -361,13 +361,16 @@ footer{
     padding: 15px 0;
     font-size: 13px;
 }
-
-
+.logo {
+    height: 80px; /* Adjust height to fit your layout */
+    width: auto;  /* Maintains aspect ratio */
+    display: block;
+}
 
 @media only screen and (max-width: 768px) {
 
     header {
-        flex-direction: column;
+
         align-items: flex-start;
 
 
@@ -417,5 +420,10 @@ footer{
     .contact-section form input,
     .contact-section form textarea{
         width: 100%;
+    }
+    .logo {
+    height: 40px; /* Adjust height to fit your layout */
+    width: auto;  /* Maintains aspect ratio */
+    display: block;
     }
 }
